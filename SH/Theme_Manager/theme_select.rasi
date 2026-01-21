@@ -1,0 +1,63 @@
+/* theme_select.rasi - Minimalist Version */
+
+configuration {
+    font: "Sans 10";
+    show-icons: true;
+    display-dmenu: ""; 
+    drun-display-format: "{name}";
+}
+
+* {
+    background-color: transparent;
+    text-color:       #ECEFF4;
+    selected-color:   #ECEFF4;
+    selected-text:    #2E3440;
+}
+
+window {
+    transparency: "real";
+    width: 300px;
+    border: 0px;
+    padding: 0px;
+    location: center;
+    anchor: center;
+    background-color: #2E3440E6; /* Slight opacity */
+    border-radius: 8px;
+}
+
+mainbox {
+    children: [ listview ];
+    padding: 10px;
+}
+
+listview {
+    columns: 1;
+    lines: 8;
+    fixed-height: false; /* Allow shrinking */
+    spacing: 0px;
+    scrollbar: false;
+}
+
+element {
+    padding: 8px 12px;
+    border-radius: 4px;
+    background-color: transparent;
+    text-color: inherit;
+}
+
+element selected.normal {
+    background-color: @selected-color;
+    text-color: @selected-text;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+    vertical-align: 0.5;
+}
+
+element-icon {
+    size: 20px;
+    padding: 0px 10px 0px 0px;
+    background-color: transparent;
+}

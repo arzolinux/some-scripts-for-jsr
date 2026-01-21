@@ -1,0 +1,7 @@
+# Add these lines to your ~/.config/hypr/hyprland.conf or where you define binds
+
+# Bind to open the Theme Switcher (Example: Super + T)
+bind = $mainMod, T, exec, /home/arzo/SH/Theme_Manager/theme_switcher.sh
+
+# Bind to cycle Wallpaper (Example: Super + W)
+bind = $mainMod, W, exec, /home/arzo/SH/Theme_Manager/wallpaper_switcher.sh
